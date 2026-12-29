@@ -18,7 +18,7 @@ Many students cannot afford expensive textbooks and study materials, while other
 - Store book listings and requests using LocalStorage.
 
 ## 🌐 Live Demo
-
+https://github.com/shagun12392ixgh1-dot/BookLoop
 
 ## 📸 Project Preview
 <img width="1920" height="1080" alt="Screenshot 2026-12-30 004547" src="https://github.com/user-attachments/assets/fdebf49c-fcc6-43ff-b9e6-c749a81c8857" />
