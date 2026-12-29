@@ -17,6 +17,16 @@ Many students cannot afford expensive textbooks and study materials, while other
 - View book condition and location.
 - Store book listings and requests using LocalStorage.
 
+## 🌐 Live Demo
+
+
+## 📸 Project Preview
+<img width="1920" height="1080" alt="Screenshot 2026-12-30 004547" src="https://github.com/user-attachments/assets/fdebf49c-fcc6-43ff-b9e6-c749a81c8857" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-30 004611" src="https://github.com/user-attachments/assets/6f4dc3d4-4673-4858-a983-554b0a393fab" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-30 004635" src="https://github.com/user-attachments/assets/4f9bcd53-f6a7-4481-96ff-f7977c694fc0" />
+
+
+
 🛠️ Technologies Used
 
 - HTML5 – Website structure
