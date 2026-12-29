@@ -59,7 +59,7 @@ This is a front-end prototype. Data is stored locally in the browser. It does no
 - Request approval and donation status tracking.
 - Improved book categories and filters.
 
-💚 Our Mission
+**💚 Our Mission**
 
 To make educational resources more accessible by ensuring that unused books can find new readers.
 
