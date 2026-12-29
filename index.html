@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookLoop | Read. Share. Empower.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <h2>BookLoop.</h2>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#books">Find Books</a>
+      <a href="#how">How It Works</a>
+      <a href="#donate">Donate a Book</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <p class="tagline">READ. SHARE. EMPOWER.</p>
+    <h1>Every Book Deserves<br>Another Chapter.</h1>
+    <p>Give your unused books a new home. Help someone learn, grow and achieve their dreams.</p>
+    <a href="#books" class="btn">Find a Book</a>
+    <a href="#donate" class="btn secondary">Donate a Book</a>
+    <p class="free-note">Every book on BookLoop is available free of cost.</p>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <h2>How BookLoop Works</h2>
+  <div class="steps">
+    <div class="step">
+      <h3>01. Donate</h3>
+      <p>List a book you no longer need.</p>
+    </div>
+    <div class="step">
+      <h3>02. Request</h3>
+      <p>Students discover and request books.</p>
+    </div>
+    <div class="step">
+      <h3>03. Receive</h3>
+      <p>Coordinate a free offline handover.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="books">
+  <h2>Find Your Next Book</h2>
+  <p>Explore books donated by readers.</p>
+
+  <input type="text" id="searchInput"
+    placeholder="Search by book title or author...">
+
+  <div id="bookList" class="book-grid"></div>
+</section>
+
+<section class="section donate-section" id="donate">
+  <h2>Donate a Book</h2>
+  <p>Someone might be waiting for the book you no longer need.</p>
+
+  <form id="donateForm">
+    <input type="text" id="bookTitle" placeholder="Book title" required>
+    <input type="text" id="author" placeholder="Author name" required>
+
+    <select id="category" required>
+      <option value="">Select category</option>
+      <option>School Textbook</option>
+      <option>College Textbook</option>
+      <option>Competitive Exam</option>
+      <option>Reference Book</option>
+      <option>Fiction / Other</option>
+    </select>
+
+    <select id="condition" required>
+      <option value="">Select book condition</option>
+      <option>Like New</option>
+      <option>Good</option>
+      <option>Acceptable</option>
+    </select>
+
+    <textarea id="description" placeholder="Short description (optional)"></textarea>
+
+    <input type="text" id="donorCity" placeholder="City" required>
+    <input type="text" id="donorArea" placeholder="Locality / General area" required>
+    <input type="tel" id="donorPhone" placeholder="Contact number" pattern="[0-9]{10}" maxlength="10" required>
+
+    <p class="privacy-note">Your contact number will not appear publicly on the book listing.</p>
+
+    <button type="submit" class="btn">List Book for Free</button>
+  </form>
+</section>
+
+<section class="section" id="requests">
+  <h2>My Book Requests</h2>
+  <div id="requestList"></div>
+</section>
+
+<footer>
+  <h2>BookLoop.</h2>
+  <p>One book can make a difference.</p>
+  <p>© 2026 BookLoop | Read. Share. Empower.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
